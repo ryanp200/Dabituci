@@ -1,0 +1,19 @@
+{
+    "idiomas": [{
+        "nome": "Coreano",
+        "img": "imgs/Flag_of_South_Korea.svg.png",
+        "pagina": "Material completo para aprender Coreano."
+    },{
+        "nome": "Chinês",
+        "img": "imgs/chinaflag.png",
+        "pagina": "Recursos avançados para estudar Mandarim."
+    },{
+        "nome": "Taiwanês",
+        "img": "imgs/Flag_of_Taiwan.png",
+        "pagina": "Conteúdos sobre o mandarim tradicional."
+    },{
+        "nome": "Japonês",
+        "img": "imgs/Flag_of_Japan.png",
+        "pagina": "Toda a base de Nihongo para iniciantes e avançados."
+    }]
+}

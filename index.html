@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DABITUCI</title>
+        <link rel="stylesheet" href="estilos/geral.css">
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            
+            nav {
+                display: flex;
+                gap: 20px;
+                padding: 20px;
+                background: #f8f9fa;
+                border-bottom: 2px solid #e9ecef;
+            }
+            
+            nav img {
+                width: 40px;
+                height: auto;
+                transition: transform 0.3s ease;
+            }
+            
+            nav img:hover {
+                transform: scale(1.1);
+            }
+            
+            body > section {
+                padding: 80px 50px;
+                text-align: center;
+            }
+            
+            h1, p {
+                font-family: 'japanwave', sans-serif;
+            }
+            h1 {
+                font-family: 'easternb', sans-serif;
+                font-size: 4rem;
+                background: linear-gradient(135deg, #c00909, #ff4444);
+                -webkit-background-clip: text;
+                background-clip: text;
+                -webkit-text-fill-color: transparent;
+                margin-bottom: 20px;
+                font-weight: 700;
+            }
+            
+            section > p {
+                word-spacing: 5px;
+                letter-spacing: 1px;
+                color: #555;
+                font-size: 1.5rem;
+                font-weight: 300;
+                line-height: 1.6;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <nav></nav>
+        <section>
+            <h1>DABITUCI</h1>
+            <p>Ampla gama de conteúdo para inciantes em Coreano, Chinês(Mandarim) e Japonês.</p>
+        </section>
+        <script>
+    fetch("json/dados.json")
+        .then(res => res.json())
+        .then(data => {
+            const nav = document.querySelector("nav");
+            data.idiomas.forEach(id=>{
+                const img = document.createElement("img");
+                img.src = id.img;
+                img.alt = id.nome;
+                
+                img.addEventListener("click",function(){
+                    alert(id.nome + ": " + id.descricao);
+                });
+
+                nav.appendChild(img);
+            });
+        })
+        .catch(err => console.error("Erro ao carregar JSON:", err));
+</script>
+
+    </body>
+</html>

@@ -1,0 +1,71 @@
+@font-face{
+    font-family: easternb;
+    src: url(../fonts/Eastern\ Brush.ttf) format('truetype');
+}
+@font-face {
+    font-family: japanwave;
+    src: url(../fonts/Japan\ wave.ttf) format('truetype');
+}
+
+:root{
+    --cor-primaria: #c00909;
+    --cor-secundaria: #ff4444;
+    --cor-texto: #555;
+    --cor-fundo: #f8f9fa;
+    --cor-borda: #e9ecef;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    min-height: 100vh;
+    background: #ffffff;
+    font-family: japanwave;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    padding: 20px 50px;
+    background: var(--cor-);
+    border-bottom: 2px solid var(--cor-borda);
+    justify-content: flex-start;
+    align-items: center;
+}
+nav img{
+    width: 40px;
+    height: auto;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+nav img:hover{
+    transform: scale(1.1);
+}
+body>section{
+    padding: 80px 50px;
+    text-align: center;
+}
+h1{
+    font-family: easternb, sans-serif;
+    font-size: 4rem;
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+section > p{
+    word-spacing: 5px;
+    letter-spacing: 1px;
+    color: var(--cor-texto);
+    font-size: 1.5rem;
+    font-weight: 300;
+    line-height: 1.6;
+}
